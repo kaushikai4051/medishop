@@ -234,7 +234,7 @@ All routes require `Authorization: Bearer <token>` except auth endpoints.
 
 ### Products
 
-| Method | Endpoint | Description |
+| Method | Endpoint | Descriptions |
 |---|---|---|
 | GET | `/api/products` | List products (paginated, search, category filter) |
 | POST | `/api/products` | Create product |
