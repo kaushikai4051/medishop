@@ -50,7 +50,8 @@ api.interceptors.response.use(
       isRefreshing = true;
 
       try {
-        const res = await axios.post('/api/auth/refresh', {}, { withCredentials: true });
+        const refreshUrl = (import.meta.env.VITE_API_URL || '/api') + '/auth/refresh';
+        const res = await axios.post(refreshUrl, {}, { withCredentials: true });
         const { accessToken, user } = res.data;
         if (setAuth) setAuth(accessToken, user);
         processQueue(null, accessToken);
