@@ -1,0 +1,11 @@
+Generated: 2026-06-14T00:00:00Z
+Files:
+  stores/authStore.test.js
+  stores/cartStore.test.js
+  utils/formatters.test.js
+  components/LoginPage.test.jsx
+  components/RegisterPage.test.jsx
+  components/ProductsPage.test.jsx
+  components/BillingPage.test.jsx
+  components/SuppliersPage.test.jsx
+  components/InvoicesListPage.test.jsx

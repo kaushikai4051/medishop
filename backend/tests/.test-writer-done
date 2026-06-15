@@ -1,0 +1,10 @@
+Generated: 2026-06-14T00:00:00Z
+Files:
+  auth.test.js
+  products.test.js
+  suppliers.test.js
+  invoices.test.js
+  purchaseOrders.test.js
+  settings.test.js
+  stockBatches.test.js
+  middleware.test.js
